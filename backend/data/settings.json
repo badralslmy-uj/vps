@@ -1,0 +1,11 @@
+{
+  "cors": {
+    "allowedDomains": [
+      "http://localhost:3000"
+    ],
+    "allowAll": false
+  },
+  "server": {
+    "port": 3000
+  }
+}
